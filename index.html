@@ -3,396 +3,202 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rayal Glow Digital | SEO & Digital Marketing Services</title>
-  <meta name="description" content="Rayal Glow Digital helps businesses grow online with SEO, website design, social media marketing, Google Ads, content marketing and digital strategy.">
+  <title>Rayal Glow Digital | SEO & Digital Marketing Agency</title>
+  <meta name="description" content="Grow your business with Rayal Glow Digital. Explore SEO, website design, social media marketing, Google Ads, content marketing and digital strategy.">
+  <meta name="theme-color" content="#fff8f6">
   <style>
-    :root {
-      --bg: #fff8f4;
-      --surface: #ffffff;
-      --surface-soft: #fff0e9;
-      --plum: #35264a;
-      --plum-soft: #59466f;
-      --coral: #f27670;
-      --coral-dark: #dc625f;
-      --lavender: #a995df;
-      --lavender-soft: #eee8fb;
-      --text: #352d3d;
-      --muted: #716879;
-      --border: #eee1e8;
-      --shadow: 0 16px 45px rgba(65, 42, 73, 0.09);
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
-    body {
-      background: var(--bg);
-      color: var(--text);
-      font-family: Inter, "Segoe UI", Arial, sans-serif;
-      line-height: 1.7;
-    }
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      width: 100%;
-      min-height: 78px;
-      padding: 16px 8%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-      background: rgba(255, 248, 244, 0.94);
-      backdrop-filter: blur(14px);
-      border-bottom: 1px solid rgba(238, 225, 232, 0.9);
-    }
-    header h2 {
-      color: var(--plum);
-      font-size: 1.45rem;
-      letter-spacing: -0.5px;
-      font-weight: 800;
-    }
-    header h2::first-letter { color: var(--coral); }
-    nav { display: flex; align-items: center; flex-wrap: wrap; gap: 28px; }
-    nav a {
-      color: var(--plum-soft);
-      text-decoration: none;
-      font-size: 0.94rem;
-      font-weight: 650;
-      transition: color .2s ease;
-    }
-    nav a:hover { color: var(--coral-dark); }
-
-    .hero {
-      position: relative;
-      isolation: isolate;
-      min-height: 650px;
-      padding: 92px 8%;
-      display: grid;
-      grid-template-columns: minmax(0, 1.1fr) minmax(300px, .9fr);
-      align-items: center;
-      gap: 55px;
-      overflow: hidden;
-      background:
-        radial-gradient(ellipse at 88% 16%, rgba(169,149,223,.30), transparent 32%),
-        radial-gradient(ellipse at 12% 88%, rgba(242,118,112,.20), transparent 34%),
-        linear-gradient(120deg, #fff1e9 0%, #fff9f6 54%, #f1ebfb 100%);
-    }
-    .hero::before, .hero::after {
-      content: "";
-      position: absolute;
-      z-index: -1;
-      border-radius: 50%;
-      pointer-events: none;
-    }
-    .hero::before {
-      width: 390px; height: 390px; right: -100px; top: -150px;
-      border: 1px solid rgba(169,149,223,.36);
-      box-shadow: 0 0 0 35px rgba(169,149,223,.07), 0 0 0 75px rgba(242,118,112,.045);
-    }
-    .hero::after {
-      width: 180px; height: 180px; left: 42%; bottom: -115px;
-      background: rgba(242,118,112,.10);
-    }
-    .hero-copy { max-width: 690px; }
-    .hero-kicker {
-      display: inline-flex; align-items: center; gap: 10px;
-      margin-bottom: 24px; padding: 8px 15px;
-      border: 1px solid #f3d1cb; border-radius: 30px;
-      color: var(--coral-dark); background: rgba(255,255,255,.72);
-      font-size: .76rem; font-weight: 800; letter-spacing: 1.2px;
-      text-transform: uppercase;
-    }
-    .hero-kicker::before {
-      content: ""; width: 8px; height: 8px; border-radius: 50%;
-      background: var(--coral); box-shadow: 0 0 0 4px rgba(242,118,112,.14);
-    }
-    .hero h1 {
-      max-width: 700px; margin-bottom: 22px; color: var(--plum);
-      font-size: clamp(2.7rem, 5.4vw, 5rem); line-height: 1.08; letter-spacing: -2.5px;
-    }
-    .hero h1 span {
-      color: var(--coral-dark);
-      background: linear-gradient(100deg, #e66d68, #9a7ed2);
-      -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
-    }
-    .hero p { max-width: 590px; margin-bottom: 32px; color: var(--muted); font-size: 1.08rem; line-height: 1.85; }
-    .hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 15px; }
-    .btn, .btn-secondary {
-      display: inline-block; padding: 13px 25px; border-radius: 9px;
-      font-weight: 750; text-decoration: none;
-      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
-    }
-    .btn {
-      border: 0; background: linear-gradient(110deg, var(--coral), #a58bdc);
-      box-shadow: 0 10px 25px rgba(218, 103, 112, .23); color: #fff;
-    }
-    .btn:hover { transform: translateY(-3px); box-shadow: 0 15px 30px rgba(218,103,112,.30); }
-    .btn-secondary { border: 1px solid #d9cce8; color: var(--plum); background: rgba(255,255,255,.65); }
-    .btn-secondary:hover { transform: translateY(-3px); background: #fff; }
-    .hero-proof {
-      display: flex; flex-wrap: wrap; gap: 12px 20px; margin-top: 32px;
-      color: var(--plum-soft); font-size: .86rem; font-weight: 600;
-    }
-    .hero-proof span::before { content: "✓"; margin-right: 8px; color: var(--coral-dark); font-weight: 900; }
-
-    .hero-visual {
-      position: relative; max-width: 480px; width: 100%; justify-self: end;
-      padding: 29px; border: 1px solid rgba(255,255,255,.9); border-radius: 22px;
-      background: rgba(255,255,255,.82); backdrop-filter: blur(12px);
-      box-shadow: 0 28px 70px rgba(74,49,89,.15), inset 0 1px #fff;
-      transform: rotate(1deg);
-    }
-    .visual-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; color: var(--muted); font-size: .8rem; font-weight: 750; letter-spacing: .8px; }
-    .visual-dots { display: flex; gap: 6px; }
-    .visual-dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--coral); }
-    .visual-dots i:nth-child(2) { background: var(--lavender); }
-    .visual-dots i:nth-child(3) { background: #e9c18e; }
-    .visual-label { color: var(--coral-dark); font-size: .74rem; letter-spacing: 1.2px; text-transform: uppercase; font-weight: 800; }
-    .visual-number { margin: 8px 0 4px; color: var(--plum); font-size: 2.4rem; font-weight: 800; line-height: 1.2; }
-    .visual-change { color: #568a78; font-size: .83rem; }
-    .visual-chart { height: 125px; margin: 22px 0; display: flex; align-items: end; gap: 9px; border-bottom: 1px solid var(--border); }
-    .visual-chart i { flex: 1; min-width: 8px; border-radius: 6px 6px 0 0; background: linear-gradient(180deg, #b8a4e7, #f28b83); opacity: .92; }
-    .visual-chart i:nth-child(1) { height: 28%; } .visual-chart i:nth-child(2) { height: 38%; } .visual-chart i:nth-child(3) { height: 33%; } .visual-chart i:nth-child(4) { height: 52%; } .visual-chart i:nth-child(5) { height: 48%; } .visual-chart i:nth-child(6) { height: 68%; } .visual-chart i:nth-child(7) { height: 61%; } .visual-chart i:nth-child(8) { height: 82%; } .visual-chart i:nth-child(9) { height: 100%; }
-    .visual-bottom { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    .visual-stat { padding: 13px; border: 1px solid var(--border); border-radius: 10px; background: #fff9f6; }
-    .visual-stat strong { display: block; color: var(--plum); font-size: 1.08rem; }
-    .visual-stat small { color: var(--muted); font-size: .75rem; }
-
-    section { padding: 86px 8%; text-align: center; }
-    section h2 { margin-bottom: 18px; color: var(--plum); font-size: clamp(1.9rem, 4vw, 2.65rem); line-height: 1.2; letter-spacing: -.8px; }
-    .about { background: linear-gradient(180deg, #fff 0%, #fff8f4 100%); }
-    .about p { max-width: 780px; margin: 0 auto; color: var(--muted); font-size: 1.04rem; }
-    #services { background: #fff8f4; }
-    .section-intro { max-width: 760px; margin: 0 auto; color: var(--muted); font-size: 1rem; }
-    .service-group-title { margin-top: 76px; padding-top: 10px; }
-    .digital-service h4 { margin: -5px 0 12px; color: #8c76bd; font-size: .86rem; font-weight: 750; }
-    .services {
-      max-width: 1180px; margin: 42px auto 0;
-      display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 22px; text-align: left;
-    }
-    .service {
-      position: relative; min-height: 210px; padding: 28px 24px;
-      border: 1px solid var(--border); border-top: 3px solid var(--coral);
-      border-radius: 15px; background: var(--surface);
-      box-shadow: 0 7px 24px rgba(65,42,73,.045);
-      transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
-    }
-    .service:nth-child(4n+2) { border-top-color: var(--lavender); }
-    .service:nth-child(4n+3) { border-top-color: #e9b88d; }
-    .service:nth-child(4n) { border-top-color: #91b9aa; }
-    .service:hover { transform: translateY(-7px); box-shadow: var(--shadow); border-color: #e5d6e5; }
-    .service h3 { margin-bottom: 13px; color: var(--plum); font-size: 1.12rem; line-height: 1.35; }
-    .service p { color: var(--muted); font-size: .93rem; line-height: 1.7; }
-    #contact {
-      background:
-        radial-gradient(ellipse at 12% 10%, rgba(255,255,255,.35), transparent 35%),
-        linear-gradient(120deg, #f9dcd5 0%, #eee6fa 100%);
-    }
-    #contact .btn { margin-top: 28px; }
-    footer { padding: 24px 8%; border-top: 1px solid var(--border); background: #35264a; color: #f9edf4; text-align: center; font-size: .9rem; }
-    .whatsapp {
-      position: fixed; right: 22px; bottom: 22px; z-index: 9999;
-      padding: 12px 19px; border-radius: 30px; background: #20b96a;
-      box-shadow: 0 7px 22px rgba(32,185,106,.25); color: #fff;
-      font-weight: 750; text-decoration: none; transition: transform .2s ease;
-    }
-    .whatsapp:hover { background: #169b58; transform: translateY(-3px); }
-
-    @media (max-width: 1050px) {
-      .services { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      header { padding-right: 5%; padding-left: 5%; }
-    }
-    @media (max-width: 760px) {
-      header { position: relative; flex-direction: column; align-items: flex-start; gap: 12px; padding: 18px 6%; }
-      nav { width: 100%; gap: 12px 20px; }
-      nav a { font-size: .9rem; }
-      .hero { min-height: auto; grid-template-columns: 1fr; gap: 45px; padding: 76px 6% 68px; }
-      .hero h1 { letter-spacing: -1px; }
-      .hero p { font-size: 1rem; }
-      .hero-visual { justify-self: center; max-width: 500px; transform: none; }
-      .hero-proof { gap: 12px 18px; font-size: .82rem; }
-      section { padding: 65px 6%; }
-      .services { grid-template-columns: 1fr; gap: 16px; }
-      .service { min-height: auto; }
-      .service-group-title { margin-top: 56px; }
-      .whatsapp { right: 14px; bottom: 14px; padding: 10px 16px; }
-    }
+    :root{--coral:#f27670;--coral-dark:#df625e;--coral-pale:#fff0ed;--ink:#282333;--muted:#716b78;--cream:#fff8f6;--white:#fff;--line:#f0e5e2;--shadow:0 18px 55px rgba(69,43,55,.09);--radius:22px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:92px}
+    body{font-family:Inter,"Segoe UI",Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.7}
+    a{color:inherit}
+    .container{width:min(1160px,88%);margin:auto}
+    .announcement{background:var(--ink);color:#fff;text-align:center;padding:8px 15px;font-size:.78rem;letter-spacing:.08em}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,248,246,.94);backdrop-filter:blur(16px);border-bottom:1px solid rgba(240,229,226,.85)}
+    .nav-wrap{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .brand{text-decoration:none;font-size:1.34rem;font-weight:850;letter-spacing:-.06em;line-height:1.1}
+    .brand span{color:var(--coral-dark)}
+    .brand small{display:block;font-size:.61rem;letter-spacing:.25em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:5px}
+    nav{display:flex;align-items:center;gap:30px}
+    nav a{text-decoration:none;color:#504958;font-size:.9rem;font-weight:650;transition:color .2s}
+    nav a:hover{color:var(--coral-dark)}
+    .nav-cta,.button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border-radius:999px;font-weight:750;transition:transform .2s,box-shadow .2s,background .2s}
+    .nav-cta{padding:11px 20px;background:var(--coral);color:#fff;font-size:.88rem}
+    .nav-cta:hover,.button-primary:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(223,98,94,.25)}
+    .hero{position:relative;overflow:hidden;padding:100px 0 94px;background:linear-gradient(120deg,#fff8f6 0%,#fff1ed 55%,#f9e8e4 100%)}
+    .hero:before{content:"";position:absolute;width:510px;height:510px;border:1px solid rgba(242,118,112,.18);border-radius:50%;right:-150px;top:-210px;box-shadow:0 0 0 55px rgba(242,118,112,.045),0 0 0 110px rgba(242,118,112,.035)}
+    .hero-grid{position:relative;display:grid;grid-template-columns:1.08fr .92fr;gap:70px;align-items:center}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--coral-dark);font-size:.75rem;font-weight:850;letter-spacing:.16em;text-transform:uppercase;margin-bottom:22px}
+    .eyebrow:before{content:"";width:26px;height:2px;background:var(--coral)}
+    h1{font-size:clamp(2.9rem,5.5vw,5.25rem);line-height:1.04;letter-spacing:-.065em;max-width:690px;margin-bottom:24px}
+    h1 em{font-style:normal;color:var(--coral-dark)}
+    .hero-copy>p{max-width:580px;color:var(--muted);font-size:1.08rem;margin-bottom:32px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:13px}
+    .button{padding:14px 24px;font-size:.92rem}
+    .button-primary{background:var(--coral);color:#fff;box-shadow:0 9px 22px rgba(223,98,94,.17)}
+    .button-outline{border:1px solid #e8c9c4;background:rgba(255,255,255,.55);color:var(--ink)}
+    .button-outline:hover{background:#fff;transform:translateY(-2px)}
+    .trust-line{display:flex;flex-wrap:wrap;gap:12px 23px;margin-top:34px;color:#625a67;font-size:.82rem;font-weight:650}
+    .trust-line span:before{content:"✓";color:var(--coral-dark);font-weight:900;margin-right:8px}
+    .hero-art{position:relative;min-height:405px;display:grid;place-items:center}
+    .orbit{position:absolute;width:350px;height:350px;border:1px solid rgba(223,98,94,.24);border-radius:50%}
+    .orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(223,98,94,.16);border-radius:50%}
+    .orbit:before{inset:25px}.orbit:after{inset:53px}
+    .growth-card{position:relative;width:min(100%,390px);padding:28px;border-radius:26px;background:rgba(255,255,255,.91);border:1px solid #fff;box-shadow:0 28px 70px rgba(74,45,54,.13);transform:rotate(-2deg)}
+    .card-head{display:flex;justify-content:space-between;align-items:center;color:var(--muted);font-size:.75rem;font-weight:800;letter-spacing:.1em}
+    .card-mark{width:34px;height:34px;border-radius:11px;background:var(--coral-pale);color:var(--coral-dark);display:grid;place-items:center;font-weight:900}
+    .growth-card h3{font-size:1.6rem;letter-spacing:-.04em;margin-top:22px}
+    .growth-card>p{color:var(--muted);font-size:.85rem}
+    .chart{height:130px;display:flex;align-items:end;gap:10px;padding:14px 2px 0;border-bottom:1px solid var(--line);margin:15px 0 20px}
+    .chart i{display:block;flex:1;border-radius:7px 7px 0 0;background:linear-gradient(180deg,#f69b92,#f27670);opacity:.9}
+    .chart i:nth-child(1){height:28%}.chart i:nth-child(2){height:42%}.chart i:nth-child(3){height:36%}.chart i:nth-child(4){height:56%}.chart i:nth-child(5){height:49%}.chart i:nth-child(6){height:72%}.chart i:nth-child(7){height:65%}.chart i:nth-child(8){height:88%}.chart i:nth-child(9){height:100%}
+    .mini-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .mini{background:#fff7f5;border:1px solid #f5e7e3;border-radius:12px;padding:12px}
+    .mini strong{display:block;font-size:.93rem}.mini small{color:var(--muted);font-size:.72rem}
+    .float-tag{position:absolute;right:-10px;bottom:30px;background:var(--ink);color:#fff;padding:13px 17px;border-radius:14px;font-size:.8rem;font-weight:750;box-shadow:var(--shadow)}
+    .section{padding:92px 0}
+    .section-heading{text-align:center;max-width:720px;margin:0 auto 45px}
+    .section-heading .eyebrow{justify-content:center}
+    .section-heading h2,.about-copy h2,.contact-box h2{font-size:clamp(2rem,4vw,3.1rem);letter-spacing:-.055em;line-height:1.13;margin-bottom:16px}
+    .section-heading p,.about-copy p{color:var(--muted)}
+    .about{background:#fff}
+    .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:75px;align-items:center}
+    .about-art{min-height:300px;border-radius:28px;background:linear-gradient(145deg,#f9d9d3,#fff0ed 55%,#f7e5e0);display:grid;place-items:center;position:relative;overflow:hidden}
+    .about-art:before,.about-art:after{content:"";position:absolute;border:1px solid rgba(223,98,94,.25);border-radius:50%}
+    .about-art:before{width:260px;height:260px}.about-art:after{width:190px;height:190px}
+    .about-symbol{position:relative;z-index:1;width:115px;height:115px;border-radius:34px;background:#fff;display:grid;place-items:center;color:var(--coral-dark);font-size:3.2rem;font-weight:900;box-shadow:var(--shadow);transform:rotate(-8deg)}
+    .about-copy .eyebrow{margin-bottom:15px}
+    .about-copy p{margin-bottom:18px}
+    .about-points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}
+    .about-points span{font-size:.86rem;font-weight:700;color:#514958}
+    .about-points span:before{content:"✦";color:var(--coral);margin-right:9px}
+    .services-section{background:var(--cream)}
+    .service-label{display:flex;align-items:center;gap:14px;margin:56px 0 24px}
+    .service-label:first-of-type{margin-top:0}
+    .service-label h3{font-size:1.5rem;letter-spacing:-.04em;white-space:nowrap}
+    .service-label span{height:1px;background:#eadbd7;flex:1}
+    .service-label small{color:var(--coral-dark);font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.7rem}
+    .service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}
+    .service-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:25px 22px;min-height:205px;transition:transform .22s,box-shadow .22s,border-color .22s}
+    .service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#efc5bf}
+    .service-icon{width:42px;height:42px;border-radius:13px;background:var(--coral-pale);display:grid;place-items:center;color:var(--coral-dark);font-size:1.15rem;font-weight:850;margin-bottom:17px}
+    .service-card h4{font-size:1.02rem;line-height:1.35;margin-bottom:10px;letter-spacing:-.02em}
+    .service-card p{font-size:.85rem;line-height:1.65;color:var(--muted)}
+    .digital-grid .service-icon{background:#fff3e9;color:#bb765c}
+    .contact-section{padding:80px 0;background:#fff}
+    .contact-box{position:relative;overflow:hidden;text-align:center;padding:66px 30px;border-radius:28px;background:linear-gradient(120deg,#f27670,#e56f6b 60%,#d9867e);color:#fff}
+    .contact-box:before,.contact-box:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.22);border-radius:50%}
+    .contact-box:before{width:320px;height:320px;top:-200px;left:-60px}.contact-box:after{width:400px;height:400px;right:-190px;bottom:-300px}
+    .contact-box>*{position:relative;z-index:1}
+    .contact-box .eyebrow{color:#fff1ed}.contact-box .eyebrow:before{background:#fff}
+    .contact-box h2{max-width:700px;margin:0 auto 15px}
+    .contact-box p{max-width:620px;margin:0 auto;color:#fff2ef}
+    .contact-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:13px;margin-top:28px}
+    .contact-actions .button-primary{background:#fff;color:var(--coral-dark);box-shadow:none}
+    .contact-actions .button-outline{border-color:rgba(255,255,255,.65);color:#fff;background:transparent}
+    footer{background:var(--ink);color:#fff;padding:28px 0}
+    .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+    footer p{font-size:.82rem;color:#d8d1db}
+    .footer-brand{font-weight:800;letter-spacing:-.03em}.footer-brand span{color:#ff9b91}
+    .whatsapp{position:fixed;right:22px;bottom:22px;z-index:30;background:#20b96a;color:#fff;text-decoration:none;font-weight:800;font-size:.86rem;padding:13px 19px;border-radius:999px;box-shadow:0 9px 25px rgba(32,185,106,.24);transition:transform .2s}
+    .whatsapp:hover{transform:translateY(-3px)}
+    @media(max-width:1000px){.hero-grid{gap:35px}.service-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:40px}}
+    @media(max-width:720px){.container{width:88%}.nav-wrap{padding:16px 0;align-items:flex-start;flex-direction:column;gap:14px}nav{width:100%;gap:17px;flex-wrap:wrap}nav a{font-size:.82rem}.nav-cta{display:none}.hero{padding:70px 0}.hero-grid{grid-template-columns:1fr;gap:38px}.hero-art{min-height:350px}.orbit{width:290px;height:290px}.growth-card{max-width:360px;padding:23px}.float-tag{right:0;bottom:10px}.section{padding:70px 0}.about-grid{grid-template-columns:1fr;gap:32px}.about-art{min-height:230px}.service-label{margin-top:43px}.service-label h3{font-size:1.25rem}.service-label small{display:none}.service-grid{grid-template-columns:1fr}.service-card{min-height:auto}.contact-box{padding:52px 22px}.footer-inner{flex-direction:column;text-align:center}.whatsapp{right:14px;bottom:14px;padding:11px 16px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
   </style>
 </head>
 <body>
-  <a class="whatsapp" href="https://wa.me/923364824704" target="_blank" rel="noopener noreferrer">WhatsApp Us</a>
-
+  <div class="announcement">STRATEGY-LED DIGITAL GROWTH · BUILT AROUND YOUR BUSINESS</div>
   <header>
-    <h2>Rayal Glow Digital</h2>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main>
-    <div class="hero" id="home">
-      <div class="hero-copy">
-        <div class="hero-kicker">SEO strategies that move you forward</div>
-        <h1>Get Found. Get More <span>Customers.</span></h1>
-        <p>Turn your website into a growth engine with strategic SEO. We help improve search visibility, attract the right audience and build long-term organic growth.</p>
-        <div class="hero-actions">
-          <a class="btn" href="#contact">Get a Free SEO Consultation</a>
-          <a class="btn-secondary" href="#services">Explore Our Services</a>
-        </div>
-        <div class="hero-proof">
-          <span>Data-driven strategy</span>
-          <span>White-hat SEO practices</span>
-          <span>Clear reporting</span>
-        </div>
-      </div>
-      <div class="hero-visual" aria-label="Illustrative SEO performance dashboard">
-        <div class="visual-top"><span>SEO PERFORMANCE</span><span class="visual-dots"><i></i><i></i><i></i></span></div>
-        <div class="visual-label">Organic growth overview</div>
-        <div class="visual-number">Visibility</div>
-        <div class="visual-change">Built through consistent SEO improvements</div>
-        <div class="visual-chart" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="visual-bottom">
-          <div class="visual-stat"><strong>On-Page</strong><small>Content & relevance</small></div>
-          <div class="visual-stat"><strong>Technical</strong><small>Site health & structure</small></div>
-        </div>
-      </div>
+    <div class="container nav-wrap">
+      <a class="brand" href="#home">Rayal Glow <span>Digital</span><small>Make your brand stand out</small></a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="#contact">Let's Talk <span aria-hidden="true">↗</span></a>
     </div>
-
-    <section id="about" class="about">
-      <h2>About Rayal Glow Digital</h2>
-      <p>Rayal Glow Digital helps businesses improve organic search rankings, attract relevant visitors and generate sustainable growth through strategic search engine optimization.</p>
-    </section>
-
-    <section id="services">
-      <h2>Our SEO Services</h2>
-      <p class="section-intro">Build a stronger search presence with practical SEO strategies that improve visibility, website performance and organic traffic.</p>
-      <div class="services">
-        <div class="service">
-          <h3>Complete SEO Audit</h3>
-          <p>Website health checks, SEO issue detection, competitor analysis and actionable optimization plans.</p>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">Your digital growth partner</div>
+          <h1>Make your brand <em>impossible</em> to ignore.</h1>
+          <p>From stronger search visibility to standout digital campaigns, we help your business build a confident online presence and connect with the people who matter.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#contact">Start Growing <span aria-hidden="true">↗</span></a><a class="button button-outline" href="#services">Explore Services</a></div>
+          <div class="trust-line"><span>Thoughtful strategies</span><span>Creative execution</span><span>Growth-focused approach</span></div>
         </div>
-        <div class="service">
-          <h3>Keyword Research</h3>
-          <p>Search intent analysis, keyword mapping and identifying valuable ranking opportunities.</p>
-        </div>
-        <div class="service">
-          <h3>On-Page SEO</h3>
-          <p>Title tags, meta descriptions, headings, URL optimization, image alt text and internal linking.</p>
-        </div>
-        <div class="service">
-          <h3>Technical SEO</h3>
-          <p>Crawlability, indexability, site architecture, XML sitemaps, robots.txt, canonical tags and Core Web Vitals.</p>
-        </div>
-        <div class="service">
-          <h3>Off-Page SEO</h3>
-          <p>Authority-building strategies, backlink profile analysis and ethical off-page optimization.</p>
-        </div>
-        <div class="service">
-          <h3>Link Building & Guest Posting</h3>
-          <p>Relevant website outreach, guest post placements, link insertions and backlink quality checks.</p>
-        </div>
-        <div class="service">
-          <h3>Local SEO</h3>
-          <p>Google Business Profile optimization, local keyword targeting, citations and map visibility.</p>
-        </div>
-        <div class="service">
-          <h3>E-Commerce SEO</h3>
-          <p>Product and category page optimization, site structure, product schema and organic store growth.</p>
-        </div>
-        <div class="service">
-          <h3>Shopify SEO</h3>
-          <p>Shopify technical checks, collection and product optimization, metadata and store SEO improvements.</p>
-        </div>
-        <div class="service">
-          <h3>WordPress SEO</h3>
-          <p>WordPress website optimization, SEO plugin setup, content structure and technical improvements.</p>
-        </div>
-        <div class="service">
-          <h3>SEO Content Optimization</h3>
-          <p>SEO-friendly website content, blog optimization, topical relevance, content gaps and content refreshes.</p>
-        </div>
-        <div class="service">
-          <h3>International SEO</h3>
-          <p>Country and language targeting, international keyword research and hreflang implementation guidance.</p>
-        </div>
-        <div class="service">
-          <h3>On-Page Content & Internal Linking</h3>
-          <p>Topic clusters, content organization, contextual internal links and improved page relevance.</p>
-        </div>
-        <div class="service">
-          <h3>SEO Analytics & Reporting</h3>
-          <p>Google Search Console, Google Analytics, ranking monitoring, traffic analysis and monthly reports.</p>
-        </div>
-        <div class="service">
-          <h3>SEO Competitor Analysis</h3>
-          <p>Competitor keyword gaps, backlink comparisons, content opportunities and ranking research.</p>
-        </div>
-        <div class="service">
-          <h3>Schema & Structured Data</h3>
-          <p>Relevant structured data implementation to help search engines understand your website content.</p>
-        </div>
-      </div>
-
-      <h2 class="service-group-title">Digital Marketing Services</h2>
-      <p class="section-intro">Reach the right audience, build your brand and turn more online visitors into customers with connected digital marketing solutions.</p>
-      <div class="services">
-        <div class="service digital-service">
-          <h3>Website Design & Development</h3>
-          <h4>Professional, user-friendly websites</h4>
-          <p>Responsive business websites and landing pages designed to create a strong first impression and guide visitors towards action.</p>
-        </div>
-        <div class="service digital-service">
-          <h3>Social Media Marketing</h3>
-          <h4>Build an active online community</h4>
-          <p>Social media planning, content calendars, page optimization and audience engagement across relevant platforms.</p>
-        </div>
-        <div class="service digital-service">
-          <h3>Google Ads & PPC</h3>
-          <h4>Reach customers with targeted campaigns</h4>
-          <p>Search campaign setup, keyword targeting, ad copy improvements and performance monitoring to support lead generation.</p>
-        </div>
-        <div class="service digital-service">
-          <h3>Content Marketing</h3>
-          <h4>Useful content that builds trust</h4>
-          <p>Content planning, blog writing, website copy and audience-focused resources that support your marketing goals.</p>
-        </div>
-        <div class="service digital-service">
-          <h3>Graphic Design & Branding</h3>
-          <h4>Create a consistent brand identity</h4>
-          <p>Branded social media creatives, promotional graphics and visual content that keep your business identity consistent.</p>
-        </div>
-        <div class="service digital-service">
-          <h3>Email Marketing</h3>
-          <h4>Stay connected with your audience</h4>
-          <p>Email campaign planning, newsletter content and customer communication to encourage engagement and repeat business.</p>
-        </div>
-        <div class="service digital-service">
-          <h3>Online Reputation Management</h3>
-          <h4>Strengthen customer confidence</h4>
-          <p>Review monitoring, business profile support and practical strategies for maintaining a positive online presence.</p>
-        </div>
-        <div class="service digital-service">
-          <h3>Digital Strategy & Analytics</h3>
-          <h4>Make smarter marketing decisions</h4>
-          <p>Campaign tracking, website insights and performance reporting to understand what is working and where to improve.</p>
+        <div class="hero-art" aria-label="Decorative digital growth dashboard illustration">
+          <div class="orbit"></div>
+          <div class="growth-card">
+            <div class="card-head"><span>YOUR DIGITAL PRESENCE</span><span class="card-mark">RG</span></div>
+            <h3>Grow with purpose.</h3><p>A connected approach to digital marketing</p>
+            <div class="chart" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="mini-grid"><div class="mini"><strong>Be Seen</strong><small>Search visibility</small></div><div class="mini"><strong>Be Chosen</strong><small>Brand connection</small></div></div>
+          </div>
+          <div class="float-tag">✨ Strategy meets creativity</div>
         </div>
       </div>
     </section>
-
-    <section id="contact" class="about">
-      <h2>Let's Grow Your Business</h2>
-      <p>Contact us to discuss your website’s SEO needs and build a strategy for long-term organic growth.</p>
-      <a class="btn" href="mailto:snakyjaf@gmail.com">Contact Us</a>
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-art" aria-hidden="true"><div class="about-symbol">RG</div></div>
+        <div class="about-copy">
+          <div class="eyebrow">A little about us</div>
+          <h2>Digital marketing with a clearer direction.</h2>
+          <p>Rayal Glow Digital helps businesses improve their online presence through strategic search engine optimization and practical digital marketing solutions.</p>
+          <p>We bring together website performance, useful content and audience-focused marketing to help your brand reach the right people and build lasting momentum.</p>
+          <div class="about-points"><span>Business-focused thinking</span><span>Clear communication</span><span>Creative problem-solving</span><span>Continuous improvement</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-heading"><div class="eyebrow">What we do</div><h2>Everything your brand needs to grow online.</h2><p>Explore our SEO and digital marketing services, designed to work together and support your business goals.</p></div>
+        <div class="service-label"><h3>Search Engine Optimization</h3><span></span><small>Be found</small></div>
+        <div class="service-grid">
+          <article class="service-card"><div class="service-icon">⌕</div><h4>Complete SEO Audit</h4><p>Website health checks, SEO issue detection, competitor analysis and actionable optimization plans.</p></article>
+          <article class="service-card"><div class="service-icon">⌗</div><h4>Keyword Research</h4><p>Search intent analysis, keyword mapping and identifying valuable ranking opportunities.</p></article>
+          <article class="service-card"><div class="service-icon">✎</div><h4>On-Page SEO</h4><p>Title tags, meta descriptions, headings, URL optimization, image alt text and internal linking.</p></article>
+          <article class="service-card"><div class="service-icon">⚙</div><h4>Technical SEO</h4><p>Crawlability, indexability, site architecture, XML sitemaps, robots.txt, canonical tags and Core Web Vitals.</p></article>
+          <article class="service-card"><div class="service-icon">↗</div><h4>Off-Page SEO</h4><p>Authority-building strategies, backlink profile analysis and ethical off-page optimization.</p></article>
+          <article class="service-card"><div class="service-icon">↔</div><h4>Link Building & Guest Posting</h4><p>Relevant website outreach, guest post placements, link insertions and backlink quality checks.</p></article>
+          <article class="service-card"><div class="service-icon">⌖</div><h4>Local SEO</h4><p>Google Business Profile optimization, local keyword targeting, citations and map visibility.</p></article>
+          <article class="service-card"><div class="service-icon">▣</div><h4>E-Commerce SEO</h4><p>Product and category page optimization, site structure, product schema and organic store growth.</p></article>
+          <article class="service-card"><div class="service-icon">S</div><h4>Shopify SEO</h4><p>Shopify technical checks, collection and product optimization, metadata and store SEO improvements.</p></article>
+          <article class="service-card"><div class="service-icon">W</div><h4>WordPress SEO</h4><p>WordPress website optimization, SEO plugin setup, content structure and technical improvements.</p></article>
+          <article class="service-card"><div class="service-icon">▤</div><h4>SEO Content Optimization</h4><p>SEO-friendly website content, blog optimization, topical relevance, content gaps and content refreshes.</p></article>
+          <article class="service-card"><div class="service-icon">◎</div><h4>International SEO</h4><p>Country and language targeting, international keyword research and hreflang implementation guidance.</p></article>
+          <article class="service-card"><div class="service-icon">⌘</div><h4>On-Page Content & Internal Linking</h4><p>Topic clusters, content organization, contextual internal links and improved page relevance.</p></article>
+          <article class="service-card"><div class="service-icon">▥</div><h4>SEO Analytics & Reporting</h4><p>Google Search Console, Google Analytics, ranking monitoring, traffic analysis and monthly reports.</p></article>
+          <article class="service-card"><div class="service-icon">◉</div><h4>SEO Competitor Analysis</h4><p>Competitor keyword gaps, backlink comparisons, content opportunities and ranking research.</p></article>
+          <article class="service-card"><div class="service-icon">◇</div><h4>Schema & Structured Data</h4><p>Relevant structured data implementation to help search engines understand your website content.</p></article>
+        </div>
+        <div class="service-label"><h3>Digital Marketing</h3><span></span><small>Stand out</small></div>
+        <div class="service-grid digital-grid">
+          <article class="service-card"><div class="service-icon">⌘</div><h4>Website Design & Development</h4><p>Responsive business websites and landing pages designed to create a strong first impression and guide visitors towards action.</p></article>
+          <article class="service-card"><div class="service-icon">♡</div><h4>Social Media Marketing</h4><p>Social media planning, content calendars, page optimization and audience engagement across relevant platforms.</p></article>
+          <article class="service-card"><div class="service-icon">▣</div><h4>Google Ads & PPC</h4><p>Search campaign setup, keyword targeting, ad copy improvements and performance monitoring to support lead generation.</p></article>
+          <article class="service-card"><div class="service-icon">✧</div><h4>Content Marketing</h4><p>Content planning, blog writing, website copy and audience-focused resources that support your marketing goals.</p></article>
+          <article class="service-card"><div class="service-icon">✿</div><h4>Graphic Design & Branding</h4><p>Branded social media creatives, promotional graphics and visual content that keep your business identity consistent.</p></article>
+          <article class="service-card"><div class="service-icon">✉</div><h4>Email Marketing</h4><p>Email campaign planning, newsletter content and customer communication to encourage engagement and repeat business.</p></article>
+          <article class="service-card"><div class="service-icon">☆</div><h4>Online Reputation Management</h4><p>Review monitoring, business profile support and practical strategies for maintaining a positive online presence.</p></article>
+          <article class="service-card"><div class="service-icon">⌁</div><h4>Digital Strategy & Analytics</h4><p>Campaign tracking, website insights and performance reporting to understand what is working and where to improve.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div class="eyebrow">Let's make it happen</div>
+          <h2>Ready to give your brand its next big glow-up?</h2>
+          <p>Tell us what you want to achieve. Let's talk about the right digital strategy for your business.</p>
+          <div class="contact-actions"><a class="button button-primary" href="mailto:snakyjaf@gmail.com">Email Us ↗</a><a class="button button-outline" href="https://wa.me/923364824704" target="_blank" rel="noopener noreferrer">Chat on WhatsApp ↗</a></div>
+        </div>
+      </div>
     </section>
   </main>
-
-  <footer>
-    <p>© 2026 Rayal Glow Digital. All rights reserved.</p>
-  </footer>
+  <footer><div class="container footer-inner"><div class="footer-brand">Rayal Glow <span>Digital</span></div><p>© 2026 Rayal Glow Digital. All rights reserved.</p><p>snakyjaf@gmail.com</p></div></footer>
+  <a class="whatsapp" href="https://wa.me/923364824704" target="_blank" rel="noopener noreferrer" aria-label="Chat with Rayal Glow Digital on WhatsApp">WhatsApp Us ↗</a>
 </body>
 </html>
